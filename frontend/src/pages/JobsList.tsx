@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef, useCallback } from 'react';
 import {
   Table,
   Card,
@@ -22,7 +22,6 @@ import { jobApi, matchApi } from '../services/api';
 import type { Job } from '../types';
 import dayjs from 'dayjs';
 
-const { Search } = Input;
 const { Option } = Select;
 
 const JobsList = () => {
@@ -35,15 +34,17 @@ const JobsList = () => {
   const [page, setPage] = useState(1);
   const [pageSize, setPageSize] = useState(20);
   const [keyword, setKeyword] = useState('');
+  const [searchKeyword, setSearchKeyword] = useState('');
   const [locationFilter, setLocationFilter] = useState<string | undefined>();
   const [departmentFilter, setDepartmentFilter] = useState<string | undefined>();
+  const debounceRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
-  const loadData = async () => {
+  const loadData = useCallback(async () => {
     try {
       setLoading(true);
       const res = await jobApi.list({
         page, pageSize,
-        keyword: keyword || undefined,
+        keyword: searchKeyword || undefined,
         location: locationFilter,
         department: departmentFilter
       });
@@ -65,23 +66,38 @@ const JobsList = () => {
     } finally {
       setLoading(false);
     }
-  };
+  }, [page, pageSize, searchKeyword, locationFilter, departmentFilter, message]);
 
   useEffect(() => {
     loadData();
-  }, [page, pageSize]);
+  }, [page, pageSize, searchKeyword, locationFilter, departmentFilter]);
 
-  const handleSearch = () => {
+  const handleKeywordChange = (value: string) => {
+    setKeyword(value);
+    if (debounceRef.current) clearTimeout(debounceRef.current);
+    debounceRef.current = setTimeout(() => {
+      setSearchKeyword(value);
+      setPage(1);
+    }, 300);
+  };
+
+  const handleLocationFilterChange = (value: string | undefined) => {
+    setLocationFilter(value);
     setPage(1);
-    loadData();
+  };
+
+  const handleDepartmentFilterChange = (value: string | undefined) => {
+    setDepartmentFilter(value);
+    setPage(1);
   };
 
   const handleReset = () => {
+    if (debounceRef.current) clearTimeout(debounceRef.current);
     setKeyword('');
+    setSearchKeyword('');
     setLocationFilter(undefined);
     setDepartmentFilter(undefined);
     setPage(1);
-    setTimeout(loadData, 0);
   };
 
   const handleDelete = async (id: number) => {
@@ -204,21 +220,21 @@ const JobsList = () => {
     <div>
       <Card style={{ marginBottom: 16 }}>
         <Space wrap>
-          <Search
+          <Input
             placeholder="搜索岗位名称/职责/要求"
             allowClear
             value={keyword}
-            onChange={e => setKeyword(e.target.value)}
-            onSearch={handleSearch}
+            onChange={e => handleKeywordChange(e.target.value)}
+            onClear={() => handleKeywordChange('')}
             style={{ width: 280 }}
-            enterButton
             prefix={<SearchOutlined />}
+            suffix={keyword && <SearchOutlined style={{ color: '#1677ff', cursor: 'pointer' }} onClick={() => { setSearchKeyword(keyword); setPage(1); }} />}
           />
           <Select
             placeholder="工作地点"
             allowClear
             value={locationFilter}
-            onChange={v => setLocationFilter(v)}
+            onChange={handleLocationFilterChange}
             style={{ width: 140 }}
           >
             <Option value="北京">北京</Option>
@@ -233,7 +249,7 @@ const JobsList = () => {
             placeholder="部门"
             allowClear
             value={departmentFilter}
-            onChange={v => setDepartmentFilter(v)}
+            onChange={handleDepartmentFilterChange}
             style={{ width: 160 }}
           >
             <Option value="技术部">技术部</Option>
@@ -243,7 +259,6 @@ const JobsList = () => {
             <Option value="人力资源部">人力资源部</Option>
             <Option value="财务部">财务部</Option>
           </Select>
-          <Button onClick={handleSearch} type="primary">查询</Button>
           <Button onClick={handleReset}>重置</Button>
           <div style={{ marginLeft: 'auto' }}>
             <Button type="primary" icon={<PlusOutlined />} onClick={() => navigate('/jobs/new')}>

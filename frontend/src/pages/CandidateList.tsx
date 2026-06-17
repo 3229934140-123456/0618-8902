@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef, useCallback } from 'react';
 import {
   Table,
   Card,
@@ -7,9 +7,7 @@ import {
   Button,
   Tag,
   Space,
-  Modal,
   Popconfirm,
-  message as msg,
   App as AntdApp,
   Tooltip
 } from 'antd';
@@ -25,7 +23,6 @@ import { candidateApi } from '../services/api';
 import type { Candidate } from '../types';
 import { STATUS_OPTIONS, STATUS_COLORS } from '../types';
 
-const { Search } = Input;
 const { Option } = Select;
 
 const CandidateList = () => {
@@ -37,18 +34,20 @@ const CandidateList = () => {
   const [page, setPage] = useState(1);
   const [pageSize, setPageSize] = useState(20);
   const [keyword, setKeyword] = useState('');
+  const [searchKeyword, setSearchKeyword] = useState('');
   const [statusFilter, setStatusFilter] = useState<string | undefined>();
   const [locationFilter, setLocationFilter] = useState<string | undefined>();
+  const debounceRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
-  const loadData = async () => {
+  const loadData = useCallback(async (opts?: { p?: number; ps?: number; kw?: string; status?: string; location?: string }) => {
     try {
       setLoading(true);
       const res = await candidateApi.list({
-        page,
-        pageSize,
-        keyword: keyword || undefined,
-        status: statusFilter,
-        location: locationFilter
+        page: opts?.p ?? page,
+        pageSize: opts?.ps ?? pageSize,
+        keyword: (opts?.kw ?? searchKeyword) || undefined,
+        status: opts?.status ?? statusFilter,
+        location: opts?.location ?? locationFilter
       });
       setData(res.list);
       setTotal(res.total);
@@ -57,26 +56,41 @@ const CandidateList = () => {
     } finally {
       setLoading(false);
     }
-  };
+  }, [page, pageSize, searchKeyword, statusFilter, locationFilter, message]);
 
   useEffect(() => {
     loadData();
-  }, [page, pageSize]);
+  }, [page, pageSize, searchKeyword, statusFilter, locationFilter]);
 
-  const handleSearch = () => {
+  const handleKeywordChange = (value: string) => {
+    setKeyword(value);
+    if (debounceRef.current) clearTimeout(debounceRef.current);
+    debounceRef.current = setTimeout(() => {
+      setSearchKeyword(value);
+      setPage(1);
+    }, 300);
+  };
+
+  const handleStatusFilterChange = (value: string | undefined) => {
+    setStatusFilter(value);
     setPage(1);
-    loadData();
+  };
+
+  const handleLocationFilterChange = (value: string | undefined) => {
+    setLocationFilter(value);
+    setPage(1);
   };
 
   const handleReset = () => {
+    if (debounceRef.current) clearTimeout(debounceRef.current);
     setKeyword('');
+    setSearchKeyword('');
     setStatusFilter(undefined);
     setLocationFilter(undefined);
     setPage(1);
-    setTimeout(loadData, 0);
   };
 
-  const handleStatusChange = async (id: number, status: string) => {
+  const handleRowStatusChange = async (id: number, status: string) => {
     try {
       await candidateApi.updateStatus(id, status);
       message.success('状态已更新');
@@ -194,7 +208,7 @@ const CandidateList = () => {
           value={status}
           size="small"
           style={{ width: '100%' }}
-          onChange={(v) => handleStatusChange(record.id, v)}
+          onChange={(v) => handleRowStatusChange(record.id, v)}
         >
           {STATUS_OPTIONS.map(s => (
             <Option key={s} value={s}>
@@ -245,21 +259,21 @@ const CandidateList = () => {
     <div>
       <Card style={{ marginBottom: 16 }}>
       <Space wrap>
-        <Search
+        <Input
           placeholder="搜索姓名/职位/技能"
           allowClear
           value={keyword}
-          onChange={e => setKeyword(e.target.value)}
-          onSearch={handleSearch}
+          onChange={e => handleKeywordChange(e.target.value)}
+          onClear={() => handleKeywordChange('')}
           style={{ width: 260 }}
-          enterButton
           prefix={<SearchOutlined />}
+          suffix={keyword && <SearchOutlined style={{ color: '#1677ff', cursor: 'pointer' }} onClick={() => { setSearchKeyword(keyword); setPage(1); }} />}
         />
         <Select
           placeholder="状态筛选"
           allowClear
           value={statusFilter}
-          onChange={v => setStatusFilter(v)}
+          onChange={handleStatusFilterChange}
           style={{ width: 140 }}
         >
           {STATUS_OPTIONS.map(s => (
@@ -270,7 +284,7 @@ const CandidateList = () => {
           placeholder="城市"
           allowClear
           value={locationFilter}
-          onChange={v => setLocationFilter(v)}
+          onChange={handleLocationFilterChange}
           style={{ width: 120 }}
         >
           <Option value="北京">北京</Option>
@@ -280,7 +294,6 @@ const CandidateList = () => {
           <Option value="广州">广州</Option>
           <Option value="南京">南京</Option>
         </Select>
-        <Button onClick={handleSearch} type="primary">查询</Button>
         <Button onClick={handleReset}>重置</Button>
         <div style={{ marginLeft: 'auto' }}>
           <Button type="primary" onClick={() => navigate('/upload')}>
