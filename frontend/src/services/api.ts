@@ -103,11 +103,13 @@ export const matchApi = {
     status?: string;
     minScore?: number;
     maxScore?: number;
+    limit?: number;
   }) => {
     const query = new URLSearchParams();
     if (params?.status) query.append('status', params.status);
     if (params?.minScore !== undefined) query.append('minScore', String(params.minScore));
     if (params?.maxScore !== undefined) query.append('maxScore', String(params.maxScore));
+    if (params?.limit !== undefined) query.append('limit', String(params.limit));
     const queryStr = query.toString() ? `?${query.toString()}` : '';
     window.open(`/api/matches/job/${jobId}/export${queryStr}`, '_blank');
   },

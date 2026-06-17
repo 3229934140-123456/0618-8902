@@ -201,7 +201,7 @@ router.post('/job/:jobId/refresh', async (req, res) => {
 router.get('/job/:jobId/export', async (req, res) => {
   try {
     const { jobId } = req.params;
-    const { status, minScore, maxScore } = req.query;
+    const { status, minScore, maxScore, limit } = req.query;
 
     const job = db.prepare('SELECT * FROM jobs WHERE id = ?').get(jobId);
     if (!job) {
@@ -220,6 +220,10 @@ router.get('/job/:jobId/export', async (req, res) => {
     if (minScore !== undefined && minScore !== null && minScore !== '') rows = rows.filter(r => r.match_score >= parseFloat(minScore));
     if (maxScore !== undefined && maxScore !== null && maxScore !== '') rows = rows.filter(r => r.match_score <= parseFloat(maxScore));
     rows.sort((a, b) => b.match_score - a.match_score);
+
+    if (limit && parseInt(limit) > 0) {
+      rows = rows.slice(0, parseInt(limit));
+    }
 
     const workbook = new ExcelJS.Workbook();
     workbook.creator = '智能招聘系统';

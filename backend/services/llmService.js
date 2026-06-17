@@ -106,10 +106,39 @@ const mockParseResume = (text) => {
       '英语', '日语', 'CET-4', 'CET-6', '雅思', '托福',
       'PMP', 'CPA', 'CFA', '软考', '教师资格证'
     ];
+    const conflicting = [
+      ['java', 'javascript'],
+      ['java', 'typescript'],
+      ['c', 'c++'],
+      ['c', 'c#'],
+    ];
     const found = [];
+    const foundLower = [];
     for (const skill of skillKeywords) {
-      if (textLower.includes(skill.toLowerCase())) {
-        found.push(skill);
+      const sk = skill.toLowerCase();
+      if (textLower.includes(sk)) {
+        let isConflict = false;
+        for (const f of foundLower) {
+          for (const [a, b] of conflicting) {
+            if ((f === a && sk === b) || (f === b && sk === a)) {
+              isConflict = true;
+              break;
+            }
+          }
+          if (isConflict) break;
+          if (f.length > sk.length && f.includes(sk) && sk.length < 4) {
+            isConflict = true;
+            break;
+          }
+          if (sk.length > f.length && sk.includes(f) && f.length < 4) {
+            isConflict = true;
+            break;
+          }
+        }
+        if (!isConflict) {
+          found.push(skill);
+          foundLower.push(sk);
+        }
       }
     }
     return found.length > 0 ? found : ['综合能力'];

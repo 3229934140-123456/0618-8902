@@ -145,57 +145,87 @@ class JsonStatement {
 
   evalCondition(cond, row) {
     if (!cond) return true;
-    const parts = cond.split(/\s+AND\s+/i);
+
+    const orParts = cond.split(/\s+OR\s+/i);
+    if (orParts.length > 1) {
+      return orParts.some(part => this.evalAndCondition(part.trim(), row));
+    }
+    return this.evalAndCondition(cond, row);
+  }
+
+  evalAndCondition(cond, row) {
+    if (!cond) return true;
+    let clean = cond.replace(/^\(/, '').replace(/\)$/, '');
+    const parts = clean.split(/\s+AND\s+/i);
     for (const part of parts) {
-      const eqMatch = part.match(/(\w+)\s*=\s*(.+)$/i);
-      if (eqMatch) {
-        const col = eqMatch[1].toLowerCase();
-        let val = eqMatch[2].trim();
-        if (val.startsWith("'") && val.endsWith("'")) {
-          val = val.slice(1, -1);
-        } else if (val === 'NULL') {
-          val = null;
-        } else if (!isNaN(Number(val)) && val !== '') {
-          val = Number(val);
-        }
-        const rowVal = row[col];
-        if (val === null) {
-          if (rowVal !== null && rowVal !== undefined) return false;
-        } else if (String(rowVal) !== String(val)) {
-          return false;
-        }
+      const trimmed = part.trim().replace(/^\(/, '').replace(/\)$/, '');
+      const orParts = trimmed.split(/\s+OR\s+/i);
+      if (orParts.length > 1) {
+        if (!orParts.some(op => this.evalSingleCondition(op.trim(), row))) return false;
         continue;
       }
-      const likeMatch = part.match(/(\w+)\s+LIKE\s+'%([^%]+)%'/i);
-      if (likeMatch) {
-        const col = likeMatch[1].toLowerCase();
-        const keyword = likeMatch[2].toLowerCase();
-        const rowVal = String(row[col] || '').toLowerCase();
-        if (!rowVal.includes(keyword)) return false;
-        continue;
+      if (!this.evalSingleCondition(trimmed, row)) return false;
+    }
+    return true;
+  }
+
+  evalSingleCondition(part, row) {
+    const likeMatch = part.match(/(\w+)\s+LIKE\s+'%([^%]+)%'/i);
+    if (likeMatch) {
+      const col = likeMatch[1].toLowerCase();
+      const keyword = likeMatch[2].toLowerCase();
+      const rowVal = String(row[col] || '').toLowerCase();
+      return rowVal.includes(keyword);
+    }
+    const eqMatch = part.match(/(\w+)\s*=\s*(.+)$/i);
+    if (eqMatch) {
+      const col = eqMatch[1].toLowerCase();
+      let val = eqMatch[2].trim();
+      if (val.startsWith("'") && val.endsWith("'")) {
+        val = val.slice(1, -1);
+      } else if (val === 'NULL') {
+        val = null;
+      } else if (!isNaN(Number(val)) && val !== '') {
+        val = Number(val);
       }
-      const geMatch = part.match(/(\w+)\s*>=\s*(\d+)/i);
-      if (geMatch) {
-        const col = geMatch[1].toLowerCase();
-        const val = Number(geMatch[2]);
-        if (Number(row[col]) < val) return false;
-        continue;
+      const rowVal = row[col];
+      if (val === null) {
+        if (rowVal !== null && rowVal !== undefined) return false;
+      } else if (String(rowVal) !== String(val)) {
+        return false;
       }
-      const leMatch = part.match(/(\w+)\s*<=\s*(\d+)/i);
-      if (leMatch) {
-        const col = leMatch[1].toLowerCase();
-        const val = Number(leMatch[2]);
-        if (Number(row[col]) > val) return false;
-        continue;
-      }
-      const neqMatch = part.match(/(\w+)\s*<>\s*(.+)$/i);
-      if (neqMatch) {
-        const col = neqMatch[1].toLowerCase();
-        let val = neqMatch[2].trim();
-        if (val.startsWith("'") && val.endsWith("'")) val = val.slice(1, -1);
-        if (String(row[col]) === String(val)) return false;
-        continue;
-      }
+      return true;
+    }
+    const geMatch = part.match(/(\w+)\s*>=\s*(\d+)/i);
+    if (geMatch) {
+      const col = geMatch[1].toLowerCase();
+      const val = Number(geMatch[2]);
+      return Number(row[col]) >= val;
+    }
+    const leMatch = part.match(/(\w+)\s*<=\s*(\d+)/i);
+    if (leMatch) {
+      const col = leMatch[1].toLowerCase();
+      const val = Number(leMatch[2]);
+      return Number(row[col]) <= val;
+    }
+    const gtMatch = part.match(/(\w+)\s*>\s*(\d+)/i);
+    if (gtMatch) {
+      const col = gtMatch[1].toLowerCase();
+      const val = Number(gtMatch[2]);
+      return Number(row[col]) > val;
+    }
+    const ltMatch = part.match(/(\w+)\s*<\s*(\d+)/i);
+    if (ltMatch) {
+      const col = ltMatch[1].toLowerCase();
+      const val = Number(ltMatch[2]);
+      return Number(row[col]) < val;
+    }
+    const neqMatch = part.match(/(\w+)\s*<>\s*(.+)$/i);
+    if (neqMatch) {
+      const col = neqMatch[1].toLowerCase();
+      let val = neqMatch[2].trim();
+      if (val.startsWith("'") && val.endsWith("'")) val = val.slice(1, -1);
+      return String(row[col]) !== String(val);
     }
     return true;
   }

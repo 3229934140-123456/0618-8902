@@ -157,8 +157,8 @@ const JobDetail = () => {
         key: 'top30',
         label: '导出匹配分前30名',
         onClick: () => {
-          matchApi.exportExcel(parseInt(id!), { minScore: 70 });
-          message.success('正在导出高分候选人...');
+          matchApi.exportExcel(parseInt(id!), { limit: 30 });
+          message.success('正在导出匹配分前30名...');
         }
       }
     ]
@@ -571,7 +571,18 @@ const JobDetail = () => {
                       <Space size={[4, 4]} wrap>
                         {cand.skills.slice(0, 5).map((s, i) => {
                           const jobSkills = job?.skills_required?.map(x => x.toLowerCase()) || [];
-                          const isMatch = jobSkills.some(js => s.toLowerCase().includes(js) || js.includes(s.toLowerCase()));
+                          const sLower = s.toLowerCase();
+                          const isMatch = jobSkills.some(js => {
+                            if (sLower === js) return true;
+                            const conflicting = [['java','javascript'],['java','typescript'],['c','c++'],['c','c#']];
+                            for (const [a,b] of conflicting) {
+                              if ((sLower===a&&js===b)||(sLower===b&&js===a)) return false;
+                            }
+                            if (js.includes(sLower)||sLower.includes(js)) {
+                              return Math.min(js.length, sLower.length) >= 3;
+                            }
+                            return false;
+                          });
                           return (
                             <Tag
                               key={i}

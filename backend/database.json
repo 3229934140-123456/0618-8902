@@ -15,12 +15,26 @@
       "expected_salary": "35-50K",
       "location": "北京",
       "self_intro": "5年前端开发经验，精通React生态，熟悉TypeScript、Vite等现代前端工程化工具链。主导过多个千万级用户产品的前端架构设计，具备良好的团队协作能力和项目管理经验。",
-      "skills": "[\"JavaScript\",\"TypeScript\",\"React\",\"Vue\",\"Node.js\",\"Webpack\",\"Vite\",\"HTML\",\"CSS\",\"Git\",\"Linux\",\"性能优化\",\"微前端\"]",
+      "skills": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Vue",
+        "Node.js",
+        "Webpack",
+        "Vite",
+        "HTML",
+        "CSS",
+        "Git",
+        "Linux",
+        "性能优化",
+        "微前端"
+      ],
       "education_list": "[{\"school\":\"北京邮电大学\",\"major\":\"计算机科学与技术\",\"degree\":\"本科\",\"startDate\":\"2014.09\",\"endDate\":\"2018.06\",\"description\":\"主修计算机科学，GPA 3.8/4.0，校级优秀毕业生\"}]",
       "work_list": "[{\"company\":\"字节跳动\",\"position\":\"高级前端工程师\",\"startDate\":\"2021.07\",\"endDate\":\"至今\",\"description\":\"负责抖音电商核心交易链路前端开发\\n主导微前端架构升级，提升团队开发效率40%\\n优化首屏加载性能，LCP从3.2s降至1.8s\"},{\"company\":\"阿里巴巴\",\"position\":\"前端工程师\",\"startDate\":\"2018.07\",\"endDate\":\"2021.06\",\"description\":\"参与淘宝营销中台前端开发\\n搭建低代码配置平台，支持千级活动页面快速上线\"}]",
       "status": "待筛选",
-      "created_at": "2026-06-17T20:37:43.231Z",
-      "updated_at": "2026-06-17T20:37:43.231Z"
+      "created_at": "2026-06-17T20:50:26.595Z",
+      "updated_at": "2026-06-17T20:50:26.595Z"
     },
     {
       "id": 2,
@@ -37,12 +51,25 @@
       "expected_salary": "28-40K",
       "location": "深圳",
       "self_intro": "硕士毕业于华中科技大学，3年React开发经验。对前端性能优化、用户体验有深入研究，热爱技术分享，多次在内部技术大会做主题分享。",
-      "skills": "[\"JavaScript\",\"TypeScript\",\"React\",\"Next.js\",\"CSS\",\"Sass\",\"Node.js\",\"MySQL\",\"性能优化\",\"Webpack\",\"Jest\",\"英语\"]",
+      "skills": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Next.js",
+        "CSS",
+        "Sass",
+        "Node.js",
+        "MySQL",
+        "性能优化",
+        "Webpack",
+        "Jest",
+        "英语"
+      ],
       "education_list": "[{\"school\":\"华中科技大学\",\"major\":\"软件工程\",\"degree\":\"硕士\",\"startDate\":\"2016.09\",\"endDate\":\"2021.06\",\"description\":\"软件工程本硕连读，研究方向：Web前端性能优化\"}]",
       "work_list": "[{\"company\":\"腾讯\",\"position\":\"前端开发工程师\",\"startDate\":\"2021.07\",\"endDate\":\"至今\",\"description\":\"负责微信小程序核心模块开发\\n优化包体积，首包减少30%\\n推动TypeScript覆盖率从60%提升至95%\"}]",
       "status": "待筛选",
-      "created_at": "2026-06-17T20:37:43.234Z",
-      "updated_at": "2026-06-17T20:37:43.234Z"
+      "created_at": "2026-06-17T20:50:26.597Z",
+      "updated_at": "2026-06-17T20:50:26.597Z"
     },
     {
       "id": 3,
@@ -63,8 +90,8 @@
       "education_list": "[{\"school\":\"西安电子科技大学\",\"major\":\"电子信息工程\",\"degree\":\"本科\",\"startDate\":\"2013.09\",\"endDate\":\"2017.06\",\"description\":\"主修电子信息工程，辅修计算机科学\"}]",
       "work_list": "[{\"company\":\"美团\",\"position\":\"全栈工程师\",\"startDate\":\"2020.03\",\"endDate\":\"至今\",\"description\":\"负责外卖订单系统核心链路设计开发\\n支持日均千万级订单，系统可用性99.99%\"},{\"company\":\"京东\",\"position\":\"后端开发工程师\",\"startDate\":\"2017.07\",\"endDate\":\"2020.02\",\"description\":\"参与京东商城商品中心系统开发\"}]",
       "status": "待筛选",
-      "created_at": "2026-06-17T20:37:43.236Z",
-      "updated_at": "2026-06-17T20:37:43.236Z"
+      "created_at": "2026-06-17T20:50:26.599Z",
+      "updated_at": "2026-06-17T20:50:26.599Z"
     },
     {
       "id": 4,
@@ -81,12 +108,25 @@
       "expected_salary": "20-30K",
       "location": "上海",
       "self_intro": "统计学专业背景，具备扎实的数据分析和数据建模能力。熟练使用Python、SQL进行数据清洗、分析和可视化，有互联网大厂实习经历。",
-      "skills": "[\"Python\",\"SQL\",\"数据分析\",\"数据挖掘\",\"数据可视化\",\"Excel\",\"MySQL\",\"机器学习\",\"Tableau\",\"统计学\",\"英语\",\"CET-6\"]",
+      "skills": [
+        "Python",
+        "SQL",
+        "数据分析",
+        "数据挖掘",
+        "数据可视化",
+        "Excel",
+        "MySQL",
+        "机器学习",
+        "Tableau",
+        "统计学",
+        "英语",
+        "CET-6"
+      ],
       "education_list": "[{\"school\":\"复旦大学\",\"major\":\"数据科学与大数据技术\",\"degree\":\"本科\",\"startDate\":\"2018.09\",\"endDate\":\"2022.06\",\"description\":\"数据科学专业，GPA 3.7/4.0，国家奖学金获得者\"}]",
       "work_list": "[{\"company\":\"拼多多\",\"position\":\"数据分析师\",\"startDate\":\"2022.07\",\"endDate\":\"至今\",\"description\":\"负责电商业务数据分析与用户增长策略\\n搭建核心业务数据看板，支持决策分析\"}]",
       "status": "待筛选",
-      "created_at": "2026-06-17T20:37:43.237Z",
-      "updated_at": "2026-06-17T20:37:43.237Z"
+      "created_at": "2026-06-17T20:50:26.601Z",
+      "updated_at": "2026-06-17T20:50:26.601Z"
     },
     {
       "id": 5,
@@ -103,12 +143,32 @@
       "expected_salary": "50-80K",
       "location": "深圳",
       "self_intro": "8年后端研发经验，精通Java生态和分布式系统设计。主导过多个千万级用户系统的架构设计与开发，有丰富的团队管理经验。",
-      "skills": "[\"Java\",\"Spring\",\"SpringBoot\",\"MySQL\",\"PostgreSQL\",\"MongoDB\",\"Redis\",\"Elasticsearch\",\"RabbitMQ\",\"Kafka\",\"微服务\",\"分布式\",\"高并发\",\"Docker\",\"Kubernetes\",\"Linux\",\"Git\",\"算法\",\"数据结构\"]",
+      "skills": [
+        "Java",
+        "Spring",
+        "SpringBoot",
+        "MySQL",
+        "PostgreSQL",
+        "MongoDB",
+        "Redis",
+        "Elasticsearch",
+        "RabbitMQ",
+        "Kafka",
+        "微服务",
+        "分布式",
+        "高并发",
+        "Docker",
+        "Kubernetes",
+        "Linux",
+        "Git",
+        "算法",
+        "数据结构"
+      ],
       "education_list": "[{\"school\":\"浙江大学\",\"major\":\"计算机应用技术\",\"degree\":\"硕士\",\"startDate\":\"2013.09\",\"endDate\":\"2016.06\",\"description\":\"研究方向：分布式数据库系统\"},{\"school\":\"武汉大学\",\"major\":\"软件工程\",\"degree\":\"本科\",\"startDate\":\"2009.09\",\"endDate\":\"2013.06\",\"description\":\"软件工程学士\"}]",
       "work_list": "[{\"company\":\"华为\",\"position\":\"后端技术专家\",\"startDate\":\"2020.01\",\"endDate\":\"至今\",\"description\":\"负责云产品核心服务架构设计\\n带领10人团队完成核心系统微服务化改造\"},{\"company\":\"百度\",\"position\":\"高级后端工程师\",\"startDate\":\"2016.07\",\"endDate\":\"2019.12\",\"description\":\"搜索广告系统核心模块研发\"}]",
       "status": "待筛选",
-      "created_at": "2026-06-17T20:37:43.239Z",
-      "updated_at": "2026-06-17T20:37:43.239Z"
+      "created_at": "2026-06-17T20:50:26.604Z",
+      "updated_at": "2026-06-17T20:50:26.604Z"
     },
     {
       "id": 6,
@@ -125,12 +185,25 @@
       "expected_salary": "30-45K",
       "location": "杭州",
       "self_intro": "4年互联网产品经验，擅长用户研究、需求分析和产品规划。主导过多款千万级用户产品的从0到1，有成功的产品增长案例。",
-      "skills": "[\"产品设计\",\"项目管理\",\"用户研究\",\"数据分析\",\"Axure\",\"Figma\",\"SQL\",\"Excel\",\"敏捷开发\",\"Scrum\",\"UI/UX\",\"市场分析\"]",
+      "skills": [
+        "产品设计",
+        "项目管理",
+        "用户研究",
+        "数据分析",
+        "Axure",
+        "Figma",
+        "SQL",
+        "Excel",
+        "敏捷开发",
+        "Scrum",
+        "UI/UX",
+        "市场分析"
+      ],
       "education_list": "[{\"school\":\"中国人民大学\",\"major\":\"人力资源管理\",\"degree\":\"本科\",\"startDate\":\"2015.09\",\"endDate\":\"2019.06\",\"description\":\"主修人力资源管理，辅修市场营销\"}]",
       "work_list": "[{\"company\":\"网易\",\"position\":\"高级产品经理\",\"startDate\":\"2022.05\",\"endDate\":\"至今\",\"description\":\"负责网易云音乐社交模块产品设计\\n独立负责从0到1打造新功能，MAU增长20%\"},{\"company\":\"小米\",\"position\":\"产品经理\",\"startDate\":\"2019.07\",\"endDate\":\"2022.04\",\"description\":\"小米社区产品经理\"}]",
       "status": "待筛选",
-      "created_at": "2026-06-17T20:37:43.241Z",
-      "updated_at": "2026-06-17T20:37:43.241Z"
+      "created_at": "2026-06-17T20:50:26.608Z",
+      "updated_at": "2026-06-17T20:50:26.608Z"
     },
     {
       "id": 7,
@@ -147,12 +220,28 @@
       "expected_salary": "35-55K",
       "location": "北京",
       "self_intro": "人工智能硕士毕业，精通深度学习、推荐算法。发表过2篇顶会论文。熟悉PyTorch、TensorFlow等主流深度学习框架。",
-      "skills": "[\"Python\",\"机器学习\",\"深度学习\",\"PyTorch\",\"TensorFlow\",\"NLP\",\"CV\",\"算法\",\"数据结构\",\"MySQL\",\"Redis\",\"Linux\",\"Git\",\"推荐系统\",\"数学建模\"]",
+      "skills": [
+        "Python",
+        "机器学习",
+        "深度学习",
+        "PyTorch",
+        "TensorFlow",
+        "NLP",
+        "CV",
+        "算法",
+        "数据结构",
+        "MySQL",
+        "Redis",
+        "Linux",
+        "Git",
+        "推荐系统",
+        "数学建模"
+      ],
       "education_list": "[{\"school\":\"清华大学\",\"major\":\"人工智能\",\"degree\":\"硕士\",\"startDate\":\"2019.09\",\"endDate\":\"2022.06\",\"description\":\"研究方向：推荐系统与深度学习\"}]",
       "work_list": "[{\"company\":\"快手\",\"position\":\"推荐算法工程师\",\"startDate\":\"2022.07\",\"endDate\":\"至今\",\"description\":\"负责短视频推荐核心算法优化\\nCTR/CVR指标显著提升\"}]",
       "status": "待筛选",
-      "created_at": "2026-06-17T20:37:43.243Z",
-      "updated_at": "2026-06-17T20:37:43.243Z"
+      "created_at": "2026-06-17T20:50:26.611Z",
+      "updated_at": "2026-06-17T20:50:26.611Z"
     }
   ],
   "jobs": [
@@ -167,10 +256,20 @@
       "description": "1. 负责公司核心业务系统的前端架构设计与开发\n2. 主导前端工程化建设，优化开发流程和工作效率\n3. 与产品经理、设计师、后端工程师紧密协作，确保高质量产品交付\n4. 进行技术选型和技术预研，推动团队技术进步\n5. 负责团队前端代码质量把控和代码评审",
       "requirements": "1. 本科及以上学历，计算机相关专业优先\n2. 3年以上前端开发经验，精通 JavaScript/TypeScript\n3. 精通 React/Vue 至少一种主流前端框架，了解其实现原理\n4. 熟悉现代前端工程化工具：Webpack/Vite/Rollup 等\n5. 具备良好的代码风格和工程化意识\n6. 有大型项目架构设计经验者优先\n7. 具备良好的沟通能力和团队协作精神",
       "benefits": "五险一金、补充商业保险、带薪年假15天、弹性工作、免费三餐、年度体检、团建活动、技术分享会、学习补贴",
-      "skills_required": "[\"JavaScript\",\"TypeScript\",\"React\",\"Vue\",\"Webpack\",\"Vite\",\"Node.js\",\"CSS\",\"性能优化\"]",
+      "skills_required": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Vue",
+        "Webpack",
+        "Vite",
+        "Node.js",
+        "CSS",
+        "性能优化"
+      ],
       "created_by": "系统初始化",
-      "created_at": "2026-06-17T20:37:43.220Z",
-      "updated_at": "2026-06-17T20:37:43.221Z"
+      "created_at": "2026-06-17T20:50:26.583Z",
+      "updated_at": "2026-06-17T20:50:26.584Z"
     },
     {
       "id": 2,
@@ -185,8 +284,8 @@
       "benefits": "五险一金、股票期权、补充医疗、14薪起、弹性工作、免费健身房、带薪年假、年度旅游、学习培训",
       "skills_required": "[\"Java\",\"SpringBoot\",\"MySQL\",\"Redis\",\"分布式\",\"微服务\",\"高并发\",\"Kafka\",\"Docker\",\"Kubernetes\"]",
       "created_by": "系统初始化",
-      "created_at": "2026-06-17T20:37:43.226Z",
-      "updated_at": "2026-06-17T20:37:43.226Z"
+      "created_at": "2026-06-17T20:50:26.589Z",
+      "updated_at": "2026-06-17T20:50:26.589Z"
     },
     {
       "id": 3,
@@ -201,8 +300,8 @@
       "benefits": "五险一金、补充医疗、13薪、弹性工作、免费午餐、年度体检、数据技能培训",
       "skills_required": "[\"Python\",\"SQL\",\"数据分析\",\"MySQL\",\"数据可视化\",\"统计学\",\"Excel\",\"机器学习\"]",
       "created_by": "系统初始化",
-      "created_at": "2026-06-17T20:37:43.229Z",
-      "updated_at": "2026-06-17T20:37:43.229Z"
+      "created_at": "2026-06-17T20:50:26.592Z",
+      "updated_at": "2026-06-17T20:50:26.592Z"
     }
   ],
   "candidate_job_matches": [
@@ -211,81 +310,81 @@
       "candidate_id": 1,
       "job_id": 1,
       "match_score": 100,
-      "match_details": "{\"matchedPoints\":[\"技能匹配：javascript\",\"技能匹配：typescript\",\"技能匹配：react\",\"技能匹配：vue\",\"技能匹配：webpack\",\"技能匹配：vite\",\"技能匹配：node.js\",\"技能匹配：css\",\"技能匹配：性能优化\",\"技能匹配：java\",\"学历达标：本科 >= 本科\",\"经验达标：5年 >= 3年\",\"地点匹配：北京\"],\"gapPoints\":[],\"skillMatchRate\":1}",
-      "created_at": "2026-06-17T20:37:43.250Z",
-      "updated_at": "2026-06-17T20:37:43.250Z"
+      "match_details": "{\"matchedPoints\":[\"技能匹配：javascript\",\"技能匹配：typescript\",\"技能匹配：react\",\"技能匹配：vue\",\"技能匹配：webpack\",\"技能匹配：vite\",\"技能匹配：node.js\",\"技能匹配：css\",\"技能匹配：性能优化\",\"学历达标：本科 >= 本科\",\"经验达标：5年 >= 3年\",\"地点匹配：北京\"],\"gapPoints\":[],\"skillMatchRate\":1}",
+      "created_at": "2026-06-17T20:50:26.619Z",
+      "updated_at": "2026-06-17T20:50:26.619Z"
     },
     {
       "id": 2,
       "candidate_id": 2,
       "job_id": 1,
-      "match_score": 85,
-      "match_details": "{\"matchedPoints\":[\"技能匹配：javascript\",\"技能匹配：typescript\",\"技能匹配：react\",\"技能匹配：webpack\",\"技能匹配：node.js\",\"技能匹配：css\",\"技能匹配：性能优化\",\"技能匹配：java\",\"学历达标：硕士 >= 本科\",\"经验达标：3年 >= 3年\"],\"gapPoints\":[\"技能待考察：vue\",\"技能待考察：vite\",\"地点差异：深圳 vs 北京\"],\"skillMatchRate\":0.8}",
-      "created_at": "2026-06-17T20:37:43.251Z",
-      "updated_at": "2026-06-17T20:37:43.251Z"
+      "match_score": 82,
+      "match_details": "{\"matchedPoints\":[\"技能匹配：javascript\",\"技能匹配：typescript\",\"技能匹配：react\",\"技能匹配：webpack\",\"技能匹配：node.js\",\"技能匹配：css\",\"技能匹配：性能优化\",\"学历达标：硕士 >= 本科\",\"经验达标：3年 >= 3年\"],\"gapPoints\":[\"技能待考察：vue\",\"技能待考察：vite\",\"地点差异：深圳 vs 北京\"],\"skillMatchRate\":0.7777777777777778}",
+      "created_at": "2026-06-17T20:50:26.620Z",
+      "updated_at": "2026-06-17T20:50:26.620Z"
     },
     {
       "id": 3,
       "candidate_id": 3,
       "job_id": 1,
-      "match_score": 58,
-      "match_details": "{\"matchedPoints\":[\"技能匹配：javascript\",\"技能匹配：vue\",\"技能匹配：node.js\",\"技能匹配：java\",\"学历达标：本科 >= 本科\",\"经验达标：7年 >= 3年\",\"地点匹配：北京\"],\"gapPoints\":[\"技能待考察：typescript\",\"技能待考察：react\",\"技能待考察：webpack\",\"技能待考察：vite\",\"技能待考察：css\",\"技能待考察：性能优化\"],\"skillMatchRate\":0.4}",
-      "created_at": "2026-06-17T20:37:43.252Z",
-      "updated_at": "2026-06-17T20:37:43.252Z"
+      "match_score": 54,
+      "match_details": "{\"matchedPoints\":[\"技能匹配：javascript\",\"技能匹配：vue\",\"技能匹配：node.js\",\"学历达标：本科 >= 本科\",\"经验达标：7年 >= 3年\",\"地点匹配：北京\"],\"gapPoints\":[\"技能待考察：typescript\",\"技能待考察：react\",\"技能待考察：webpack\",\"技能待考察：vite\",\"技能待考察：css\",\"技能待考察：性能优化\"],\"skillMatchRate\":0.3333333333333333}",
+      "created_at": "2026-06-17T20:50:26.621Z",
+      "updated_at": "2026-06-17T20:50:26.621Z"
     },
     {
       "id": 4,
       "candidate_id": 4,
       "job_id": 1,
-      "match_score": 16,
-      "match_details": "{\"matchedPoints\":[\"学历达标：本科 >= 本科\"],\"gapPoints\":[\"技能待考察：javascript\",\"技能待考察：typescript\",\"技能待考察：react\",\"技能待考察：vue\",\"技能待考察：webpack\",\"技能待考察：vite\",\"技能待考察：node.js\",\"技能待考察：css\",\"技能待考察：性能优化\",\"技能待考察：java\",\"经验差距：1年 < 3年\",\"地点差异：上海 vs 北京\"],\"skillMatchRate\":0}",
-      "created_at": "2026-06-17T20:37:43.252Z",
-      "updated_at": "2026-06-17T20:37:43.252Z"
+      "match_score": 19,
+      "match_details": "{\"matchedPoints\":[\"学历达标：本科 >= 本科\"],\"gapPoints\":[\"技能待考察：javascript\",\"技能待考察：typescript\",\"技能待考察：react\",\"技能待考察：vue\",\"技能待考察：webpack\",\"技能待考察：vite\",\"技能待考察：node.js\",\"技能待考察：css\",\"技能待考察：性能优化\",\"经验差距：1年 < 3年\",\"地点差异：上海 vs 北京\"],\"skillMatchRate\":0}",
+      "created_at": "2026-06-17T20:50:26.622Z",
+      "updated_at": "2026-06-17T20:50:26.622Z"
     },
     {
       "id": 5,
       "candidate_id": 5,
       "job_id": 1,
-      "match_score": 37,
-      "match_details": "{\"matchedPoints\":[\"技能匹配：javascript\",\"技能匹配：java\",\"学历达标：硕士 >= 本科\",\"经验达标：8年 >= 3年\"],\"gapPoints\":[\"技能待考察：typescript\",\"技能待考察：react\",\"技能待考察：vue\",\"技能待考察：webpack\",\"技能待考察：vite\",\"技能待考察：node.js\",\"技能待考察：css\",\"技能待考察：性能优化\",\"地点差异：深圳 vs 北京\"],\"skillMatchRate\":0.2}",
-      "created_at": "2026-06-17T20:37:43.253Z",
-      "updated_at": "2026-06-17T20:37:43.253Z"
+      "match_score": 24,
+      "match_details": "{\"matchedPoints\":[\"学历达标：硕士 >= 本科\",\"经验达标：8年 >= 3年\"],\"gapPoints\":[\"技能待考察：javascript\",\"技能待考察：typescript\",\"技能待考察：react\",\"技能待考察：vue\",\"技能待考察：webpack\",\"技能待考察：vite\",\"技能待考察：node.js\",\"技能待考察：css\",\"技能待考察：性能优化\",\"地点差异：深圳 vs 北京\"],\"skillMatchRate\":0}",
+      "created_at": "2026-06-17T20:50:26.622Z",
+      "updated_at": "2026-06-17T20:50:26.622Z"
     },
     {
       "id": 6,
       "candidate_id": 6,
       "job_id": 1,
-      "match_score": 21,
-      "match_details": "{\"matchedPoints\":[\"学历达标：本科 >= 本科\",\"经验达标：4年 >= 3年\"],\"gapPoints\":[\"技能待考察：javascript\",\"技能待考察：typescript\",\"技能待考察：react\",\"技能待考察：vue\",\"技能待考察：webpack\",\"技能待考察：vite\",\"技能待考察：node.js\",\"技能待考察：css\",\"技能待考察：性能优化\",\"技能待考察：java\",\"地点差异：杭州 vs 北京\"],\"skillMatchRate\":0}",
-      "created_at": "2026-06-17T20:37:43.254Z",
-      "updated_at": "2026-06-17T20:37:43.254Z"
+      "match_score": 24,
+      "match_details": "{\"matchedPoints\":[\"学历达标：本科 >= 本科\",\"经验达标：4年 >= 3年\"],\"gapPoints\":[\"技能待考察：javascript\",\"技能待考察：typescript\",\"技能待考察：react\",\"技能待考察：vue\",\"技能待考察：webpack\",\"技能待考察：vite\",\"技能待考察：node.js\",\"技能待考察：css\",\"技能待考察：性能优化\",\"地点差异：杭州 vs 北京\"],\"skillMatchRate\":0}",
+      "created_at": "2026-06-17T20:50:26.623Z",
+      "updated_at": "2026-06-17T20:50:26.623Z"
     },
     {
       "id": 7,
       "candidate_id": 7,
       "job_id": 1,
-      "match_score": 21,
-      "match_details": "{\"matchedPoints\":[\"学历达标：硕士 >= 本科\",\"地点匹配：北京\"],\"gapPoints\":[\"技能待考察：javascript\",\"技能待考察：typescript\",\"技能待考察：react\",\"技能待考察：vue\",\"技能待考察：webpack\",\"技能待考察：vite\",\"技能待考察：node.js\",\"技能待考察：css\",\"技能待考察：性能优化\",\"技能待考察：java\",\"经验差距：1年 < 3年\"],\"skillMatchRate\":0}",
-      "created_at": "2026-06-17T20:37:43.254Z",
-      "updated_at": "2026-06-17T20:37:43.254Z"
+      "match_score": 24,
+      "match_details": "{\"matchedPoints\":[\"学历达标：硕士 >= 本科\",\"地点匹配：北京\"],\"gapPoints\":[\"技能待考察：javascript\",\"技能待考察：typescript\",\"技能待考察：react\",\"技能待考察：vue\",\"技能待考察：webpack\",\"技能待考察：vite\",\"技能待考察：node.js\",\"技能待考察：css\",\"技能待考察：性能优化\",\"经验差距：1年 < 3年\"],\"skillMatchRate\":0}",
+      "created_at": "2026-06-17T20:50:26.624Z",
+      "updated_at": "2026-06-17T20:50:26.624Z"
     },
     {
       "id": 8,
       "candidate_id": 1,
       "job_id": 2,
-      "match_score": 26,
-      "match_details": "{\"matchedPoints\":[\"技能匹配：java\",\"学历达标：本科 >= 本科\",\"经验达标：5年 >= 5年\"],\"gapPoints\":[\"技能待考察：springboot\",\"技能待考察：mysql\",\"技能待考察：redis\",\"技能待考察：分布式\",\"技能待考察：微服务\",\"技能待考察：高并发\",\"技能待考察：kafka\",\"技能待考察：docker\",\"技能待考察：kubernetes\",\"技能待考察：spring\",\"地点差异：北京 vs 深圳\"],\"skillMatchRate\":0.09090909090909091}",
-      "created_at": "2026-06-17T20:37:43.255Z",
-      "updated_at": "2026-06-17T20:37:43.255Z"
+      "match_score": 18,
+      "match_details": "{\"matchedPoints\":[\"学历达标：本科 >= 本科\",\"经验达标：5年 >= 5年\"],\"gapPoints\":[\"技能待考察：java\",\"技能待考察：springboot\",\"技能待考察：mysql\",\"技能待考察：redis\",\"技能待考察：分布式\",\"技能待考察：微服务\",\"技能待考察：高并发\",\"技能待考察：kafka\",\"技能待考察：docker\",\"技能待考察：kubernetes\",\"技能待考察：spring\",\"地点差异：北京 vs 深圳\"],\"skillMatchRate\":0}",
+      "created_at": "2026-06-17T20:50:26.625Z",
+      "updated_at": "2026-06-17T20:50:26.625Z"
     },
     {
       "id": 9,
       "candidate_id": 2,
       "job_id": 2,
-      "match_score": 33,
-      "match_details": "{\"matchedPoints\":[\"技能匹配：java\",\"技能匹配：mysql\",\"学历达标：硕士 >= 本科\",\"地点匹配：深圳\"],\"gapPoints\":[\"技能待考察：springboot\",\"技能待考察：redis\",\"技能待考察：分布式\",\"技能待考察：微服务\",\"技能待考察：高并发\",\"技能待考察：kafka\",\"技能待考察：docker\",\"技能待考察：kubernetes\",\"技能待考察：spring\",\"经验差距：3年 < 5年\"],\"skillMatchRate\":0.18181818181818182}",
-      "created_at": "2026-06-17T20:37:43.255Z",
-      "updated_at": "2026-06-17T20:37:43.255Z"
+      "match_score": 26,
+      "match_details": "{\"matchedPoints\":[\"技能匹配：mysql\",\"学历达标：硕士 >= 本科\",\"地点匹配：深圳\"],\"gapPoints\":[\"技能待考察：java\",\"技能待考察：springboot\",\"技能待考察：redis\",\"技能待考察：分布式\",\"技能待考察：微服务\",\"技能待考察：高并发\",\"技能待考察：kafka\",\"技能待考察：docker\",\"技能待考察：kubernetes\",\"技能待考察：spring\",\"经验差距：3年 < 5年\"],\"skillMatchRate\":0.09090909090909091}",
+      "created_at": "2026-06-17T20:50:26.625Z",
+      "updated_at": "2026-06-17T20:50:26.625Z"
     },
     {
       "id": 10,
@@ -293,8 +392,8 @@
       "job_id": 2,
       "match_score": 95,
       "match_details": "{\"matchedPoints\":[\"技能匹配：java\",\"技能匹配：springboot\",\"技能匹配：mysql\",\"技能匹配：redis\",\"技能匹配：分布式\",\"技能匹配：微服务\",\"技能匹配：高并发\",\"技能匹配：docker\",\"技能匹配：kubernetes\",\"技能匹配：spring\",\"学历达标：本科 >= 本科\",\"经验达标：7年 >= 5年\"],\"gapPoints\":[\"技能待考察：kafka\",\"地点差异：北京 vs 深圳\"],\"skillMatchRate\":0.9090909090909091}",
-      "created_at": "2026-06-17T20:37:43.256Z",
-      "updated_at": "2026-06-17T20:37:43.256Z"
+      "created_at": "2026-06-17T20:50:26.626Z",
+      "updated_at": "2026-06-17T20:50:26.626Z"
     },
     {
       "id": 11,
@@ -302,8 +401,8 @@
       "job_id": 2,
       "match_score": 21,
       "match_details": "{\"matchedPoints\":[\"技能匹配：mysql\",\"学历达标：本科 >= 本科\"],\"gapPoints\":[\"技能待考察：java\",\"技能待考察：springboot\",\"技能待考察：redis\",\"技能待考察：分布式\",\"技能待考察：微服务\",\"技能待考察：高并发\",\"技能待考察：kafka\",\"技能待考察：docker\",\"技能待考察：kubernetes\",\"技能待考察：spring\",\"经验差距：1年 < 5年\",\"地点差异：上海 vs 深圳\"],\"skillMatchRate\":0.09090909090909091}",
-      "created_at": "2026-06-17T20:37:43.257Z",
-      "updated_at": "2026-06-17T20:37:43.257Z"
+      "created_at": "2026-06-17T20:50:26.627Z",
+      "updated_at": "2026-06-17T20:50:26.627Z"
     },
     {
       "id": 12,
@@ -311,8 +410,8 @@
       "job_id": 2,
       "match_score": 100,
       "match_details": "{\"matchedPoints\":[\"技能匹配：java\",\"技能匹配：springboot\",\"技能匹配：mysql\",\"技能匹配：redis\",\"技能匹配：分布式\",\"技能匹配：微服务\",\"技能匹配：高并发\",\"技能匹配：kafka\",\"技能匹配：docker\",\"技能匹配：kubernetes\",\"技能匹配：spring\",\"学历达标：硕士 >= 本科\",\"经验达标：8年 >= 5年\",\"地点匹配：深圳\"],\"gapPoints\":[],\"skillMatchRate\":1}",
-      "created_at": "2026-06-17T20:37:43.257Z",
-      "updated_at": "2026-06-17T20:37:43.257Z"
+      "created_at": "2026-06-17T20:50:26.627Z",
+      "updated_at": "2026-06-17T20:50:26.627Z"
     },
     {
       "id": 13,
@@ -320,8 +419,8 @@
       "job_id": 2,
       "match_score": 21,
       "match_details": "{\"matchedPoints\":[\"技能匹配：mysql\",\"学历达标：本科 >= 本科\"],\"gapPoints\":[\"技能待考察：java\",\"技能待考察：springboot\",\"技能待考察：redis\",\"技能待考察：分布式\",\"技能待考察：微服务\",\"技能待考察：高并发\",\"技能待考察：kafka\",\"技能待考察：docker\",\"技能待考察：kubernetes\",\"技能待考察：spring\",\"经验差距：4年 < 5年\",\"地点差异：杭州 vs 深圳\"],\"skillMatchRate\":0.09090909090909091}",
-      "created_at": "2026-06-17T20:37:43.258Z",
-      "updated_at": "2026-06-17T20:37:43.258Z"
+      "created_at": "2026-06-17T20:50:26.628Z",
+      "updated_at": "2026-06-17T20:50:26.628Z"
     },
     {
       "id": 14,
@@ -329,17 +428,17 @@
       "job_id": 2,
       "match_score": 28,
       "match_details": "{\"matchedPoints\":[\"技能匹配：mysql\",\"技能匹配：redis\",\"学历达标：硕士 >= 本科\"],\"gapPoints\":[\"技能待考察：java\",\"技能待考察：springboot\",\"技能待考察：分布式\",\"技能待考察：微服务\",\"技能待考察：高并发\",\"技能待考察：kafka\",\"技能待考察：docker\",\"技能待考察：kubernetes\",\"技能待考察：spring\",\"经验差距：1年 < 5年\",\"地点差异：北京 vs 深圳\"],\"skillMatchRate\":0.18181818181818182}",
-      "created_at": "2026-06-17T20:37:43.258Z",
-      "updated_at": "2026-06-17T20:37:43.258Z"
+      "created_at": "2026-06-17T20:50:26.629Z",
+      "updated_at": "2026-06-17T20:50:26.629Z"
     },
     {
       "id": 15,
       "candidate_id": 1,
       "job_id": 3,
-      "match_score": 15,
-      "match_details": "{\"matchedPoints\":[\"学历达标：本科 >= 本科\"],\"gapPoints\":[\"技能待考察：javascript\",\"技能待考察：typescript\",\"技能待考察：react\",\"技能待考察：vue\",\"技能待考察：webpack\",\"技能待考察：vite\",\"技能待考察：node.js\",\"技能待考察：css\",\"技能待考察：性能优化\",\"技能待考察：java\",\"经验差距：1年 < 3年\",\"地点差异：上海 vs 北京\"],\"skillMatchRate\":0}",
-      "created_at": "2026-06-17T20:37:43.259Z",
-      "updated_at": "2026-06-17T20:38:11.094Z"
+      "match_score": 27,
+      "match_details": "{\"matchedPoints\":[\"学历达标：本科 >= 本科\",\"经验达标：5年 >= 1年\"],\"gapPoints\":[\"技能待考察：python\",\"技能待考察：sql\",\"技能待考察：数据分析\",\"技能待考察：mysql\",\"技能待考察：数据可视化\",\"技能待考察：统计学\",\"技能待考察：excel\",\"技能待考察：机器学习\",\"地点差异：北京 vs 上海\"],\"skillMatchRate\":0}",
+      "created_at": "2026-06-17T20:50:26.629Z",
+      "updated_at": "2026-06-17T20:50:26.629Z"
     },
     {
       "id": 16,
@@ -347,26 +446,26 @@
       "job_id": 3,
       "match_score": 45,
       "match_details": "{\"matchedPoints\":[\"技能匹配：sql\",\"技能匹配：mysql\",\"学历达标：硕士 >= 本科\",\"经验达标：3年 >= 1年\"],\"gapPoints\":[\"技能待考察：python\",\"技能待考察：数据分析\",\"技能待考察：数据可视化\",\"技能待考察：统计学\",\"技能待考察：excel\",\"技能待考察：机器学习\",\"地点差异：深圳 vs 上海\"],\"skillMatchRate\":0.25}",
-      "created_at": "2026-06-17T20:37:43.259Z",
-      "updated_at": "2026-06-17T20:37:43.259Z"
+      "created_at": "2026-06-17T20:50:26.630Z",
+      "updated_at": "2026-06-17T20:50:26.630Z"
     },
     {
       "id": 17,
       "candidate_id": 3,
       "job_id": 3,
-      "match_score": 45,
-      "match_details": "{\"matchedPoints\":[\"技能匹配：sql\",\"技能匹配：mysql\",\"学历达标：本科 >= 本科\",\"经验达标：7年 >= 1年\"],\"gapPoints\":[\"技能待考察：python\",\"技能待考察：数据分析\",\"技能待考察：数据可视化\",\"技能待考察：统计学\",\"技能待考察：excel\",\"技能待考察：机器学习\",\"地点差异：北京 vs 上海\"],\"skillMatchRate\":0.25}",
-      "created_at": "2026-06-17T20:37:43.260Z",
-      "updated_at": "2026-06-17T20:37:43.260Z"
+      "match_score": 17,
+      "match_details": "{\"matchedPoints\":[\"学历达标：本科 >= 本科\",\"经验达标：5年 >= 5年\"],\"gapPoints\":[\"技能待考察：java\",\"技能待考察：springboot\",\"技能待考察：mysql\",\"技能待考察：redis\",\"技能待考察：分布式\",\"技能待考察：微服务\",\"技能待考察：高并发\",\"技能待考察：kafka\",\"技能待考察：docker\",\"技能待考察：kubernetes\",\"技能待考察：spring\",\"地点差异：北京 vs 深圳\"],\"skillMatchRate\":0}",
+      "created_at": "2026-06-17T20:50:26.630Z",
+      "updated_at": "2026-06-17T20:54:48.049Z"
     },
     {
       "id": 18,
       "candidate_id": 4,
       "job_id": 3,
-      "match_score": 100,
-      "match_details": "{\"matchedPoints\":[\"技能匹配：python\",\"技能匹配：sql\",\"技能匹配：数据分析\",\"技能匹配：mysql\",\"技能匹配：数据可视化\",\"技能匹配：统计学\",\"技能匹配：excel\",\"技能匹配：机器学习\",\"学历达标：本科 >= 本科\",\"经验达标：1年 >= 1年\",\"地点匹配：上海\"],\"gapPoints\":[],\"skillMatchRate\":1}",
-      "created_at": "2026-06-17T20:37:43.260Z",
-      "updated_at": "2026-06-17T20:37:43.260Z"
+      "match_score": 18,
+      "match_details": "{\"matchedPoints\":[\"学历达标：本科 >= 本科\"],\"gapPoints\":[\"技能待考察：javascript\",\"技能待考察：typescript\",\"技能待考察：react\",\"技能待考察：vue\",\"技能待考察：webpack\",\"技能待考察：vite\",\"技能待考察：node.js\",\"技能待考察：css\",\"技能待考察：性能优化\",\"经验差距：1年 < 3年\",\"地点差异：上海 vs 北京\"],\"skillMatchRate\":0}",
+      "created_at": "2026-06-17T20:50:26.631Z",
+      "updated_at": "2026-06-17T20:54:38.683Z"
     },
     {
       "id": 19,
@@ -374,8 +473,8 @@
       "job_id": 3,
       "match_score": 45,
       "match_details": "{\"matchedPoints\":[\"技能匹配：sql\",\"技能匹配：mysql\",\"学历达标：硕士 >= 本科\",\"经验达标：8年 >= 1年\"],\"gapPoints\":[\"技能待考察：python\",\"技能待考察：数据分析\",\"技能待考察：数据可视化\",\"技能待考察：统计学\",\"技能待考察：excel\",\"技能待考察：机器学习\",\"地点差异：深圳 vs 上海\"],\"skillMatchRate\":0.25}",
-      "created_at": "2026-06-17T20:37:43.261Z",
-      "updated_at": "2026-06-17T20:37:43.261Z"
+      "created_at": "2026-06-17T20:50:26.632Z",
+      "updated_at": "2026-06-17T20:50:26.632Z"
     },
     {
       "id": 20,
@@ -383,17 +482,17 @@
       "job_id": 3,
       "match_score": 62,
       "match_details": "{\"matchedPoints\":[\"技能匹配：sql\",\"技能匹配：数据分析\",\"技能匹配：mysql\",\"技能匹配：excel\",\"学历达标：本科 >= 本科\",\"经验达标：4年 >= 1年\"],\"gapPoints\":[\"技能待考察：python\",\"技能待考察：数据可视化\",\"技能待考察：统计学\",\"技能待考察：机器学习\",\"地点差异：杭州 vs 上海\"],\"skillMatchRate\":0.5}",
-      "created_at": "2026-06-17T20:37:43.262Z",
-      "updated_at": "2026-06-17T20:37:43.262Z"
+      "created_at": "2026-06-17T20:50:26.632Z",
+      "updated_at": "2026-06-17T20:50:26.632Z"
     },
     {
       "id": 21,
       "candidate_id": 7,
       "job_id": 3,
       "match_score": 21,
-      "match_details": "{\"matchedPoints\":[\"学历达标：本科 >= 本科\",\"经验达标：4年 >= 3年\"],\"gapPoints\":[\"技能待考察：javascript\",\"技能待考察：typescript\",\"技能待考察：react\",\"技能待考察：vue\",\"技能待考察：webpack\",\"技能待考察：vite\",\"技能待考察：node.js\",\"技能待考察：css\",\"技能待考察：性能优化\",\"技能待考察：java\",\"地点差异：杭州 vs 北京\"],\"skillMatchRate\":0}",
-      "created_at": "2026-06-17T20:37:43.262Z",
-      "updated_at": "2026-06-17T20:38:11.101Z"
+      "match_details": "{\"matchedPoints\":[\"学历达标：硕士 >= 本科\",\"经验达标：8年 >= 3年\"],\"gapPoints\":[\"技能待考察：javascript\",\"技能待考察：typescript\",\"技能待考察：react\",\"技能待考察：vue\",\"技能待考察：webpack\",\"技能待考察：vite\",\"技能待考察：node.js\",\"技能待考察：css\",\"技能待考察：性能优化\",\"地点差异：深圳 vs 北京\"],\"skillMatchRate\":0}",
+      "created_at": "2026-06-17T20:50:26.633Z",
+      "updated_at": "2026-06-17T20:54:38.688Z"
     }
   ],
   "notes": [
@@ -403,8 +502,8 @@
       "job_id": 1,
       "content": "前端技术扎实，React经验丰富，沟通顺畅。建议安排技术面试。",
       "created_by": "HR张经理",
-      "created_at": "2026-06-17T20:37:43.247Z",
-      "updated_at": "2026-06-17T20:37:43.247Z"
+      "created_at": "2026-06-17T20:50:26.616Z",
+      "updated_at": "2026-06-17T20:50:26.616Z"
     },
     {
       "id": 2,
@@ -412,8 +511,8 @@
       "job_id": 1,
       "content": "学历背景好，性能优化经验匹配，电话初筛通过，推荐技术二面。",
       "created_by": "HR张经理",
-      "created_at": "2026-06-17T20:37:43.248Z",
-      "updated_at": "2026-06-17T20:37:43.248Z"
+      "created_at": "2026-06-17T20:50:26.616Z",
+      "updated_at": "2026-06-17T20:50:26.616Z"
     },
     {
       "id": 3,
@@ -421,8 +520,8 @@
       "job_id": 2,
       "content": "8年经验，技术栈完全匹配，有团队管理经验。已通过初筛，约CTO面试。",
       "created_by": "HR李主管",
-      "created_at": "2026-06-17T20:37:43.248Z",
-      "updated_at": "2026-06-17T20:37:43.248Z"
+      "created_at": "2026-06-17T20:50:26.617Z",
+      "updated_at": "2026-06-17T20:50:26.617Z"
     },
     {
       "id": 4,
@@ -430,8 +529,8 @@
       "job_id": 3,
       "content": "数据分析基本功扎实，统计学背景优势。",
       "created_by": "HR王助理",
-      "created_at": "2026-06-17T20:37:43.249Z",
-      "updated_at": "2026-06-17T20:37:43.249Z"
+      "created_at": "2026-06-17T20:50:26.617Z",
+      "updated_at": "2026-06-17T20:50:26.617Z"
     },
     {
       "id": 5,
@@ -439,8 +538,8 @@
       "job_id": null,
       "content": "算法能力出众，有顶会论文。建议重点关注AI相关岗位。",
       "created_by": "HR张经理",
-      "created_at": "2026-06-17T20:37:43.249Z",
-      "updated_at": "2026-06-17T20:37:43.249Z"
+      "created_at": "2026-06-17T20:50:26.618Z",
+      "updated_at": "2026-06-17T20:50:26.618Z"
     }
   ],
   "meta": {

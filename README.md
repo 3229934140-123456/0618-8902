@@ -26,8 +26,9 @@
 ```
 招聘系统/
 ├── backend/                 # Node.js + Express 后端
-│   ├── database.js          # SQLite数据库（better-sqlite3）
+│   ├── database.js          # 纯JSON文件数据库（零依赖、免安装）
 │   ├── server.js            # 服务入口
+│   ├── database.json        # 数据自动保存在此文件（运行后生成）
 │   ├── routes/
 │   │   ├── candidates.js    # 候选人接口（上传、解析、CRUD、状态）
 │   │   ├── jobs.js          # 岗位接口（CRUD）

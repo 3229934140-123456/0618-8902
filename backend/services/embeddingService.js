@@ -143,6 +143,58 @@ export const buildJobText = (job) => {
   return parts.join('\n');
 };
 
+const SKILL_ALIASES = {
+  'js': 'javascript',
+  'ts': 'typescript',
+  'py': 'python',
+  'k8s': 'kubernetes',
+  'golang': 'go',
+  'node': 'node.js',
+  'nodejs': 'node.js',
+  'react.js': 'react',
+  'reactjs': 'react',
+  'vue.js': 'vue',
+  'vuejs': 'vue',
+  'angular.js': 'angular',
+  'angularjs': 'angular',
+  'next.js': 'next',
+  'nuxt.js': 'nuxt',
+  'springboot': 'spring boot',
+  'spring-boot': 'spring boot',
+  'tensorflow': '深度学习',
+  'pytorch': '深度学习',
+};
+
+const CONFLICTING_SKILLS = [
+  ['java', 'javascript'],
+  ['java', 'typescript'],
+  ['c', 'c++'],
+  ['c', 'c#'],
+];
+
+const isSkillMatch = (candidateSkill, jobSkill) => {
+  const cs = candidateSkill.toLowerCase().trim();
+  const js = jobSkill.toLowerCase().trim();
+
+  if (cs === js) return true;
+
+  const csNorm = SKILL_ALIASES[cs] || cs;
+  const jsNorm = SKILL_ALIASES[js] || js;
+  if (csNorm === jsNorm) return true;
+  if (csNorm === js || cs === jsNorm) return true;
+
+  for (const [a, b] of CONFLICTING_SKILLS) {
+    if ((cs === a && js === b) || (cs === b && js === a)) return false;
+  }
+
+  if (js.includes(cs) || cs.includes(js)) {
+    if (cs.length >= 3 && js.length >= 3) return true;
+    return false;
+  }
+
+  return false;
+};
+
 export const analyzeMatchDetails = (job, candidate) => {
   const matchedPoints = [];
   const gapPoints = [];
@@ -159,7 +211,16 @@ export const analyzeMatchDetails = (job, candidate) => {
     const skillsInReq = ['javascript', 'typescript', 'python', 'java', 'react', 'vue', 'node', 'spring', 'mysql', 'mongodb', 'redis', 'docker', 'linux', 'git', '算法', '数据分析'];
     for (const sk of skillsInReq) {
       if (job.requirements.toLowerCase().includes(sk) && !jobSkills.includes(sk)) {
-        jobSkills.push(sk);
+        let conflictWithExisting = false;
+        for (const existing of jobSkills) {
+          if (!isSkillMatch(existing, sk) && (existing.includes(sk) || sk.includes(existing))) {
+            conflictWithExisting = true;
+            break;
+          }
+        }
+        if (!conflictWithExisting) {
+          jobSkills.push(sk);
+        }
       }
     }
   }
@@ -174,7 +235,7 @@ export const analyzeMatchDetails = (job, candidate) => {
 
   if (jobSkills.length > 0) {
     for (const js of jobSkills) {
-      const matched = candidateSkills.some(cs => cs.includes(js) || js.includes(cs));
+      const matched = candidateSkills.some(cs => isSkillMatch(cs, js));
       if (matched) {
         matchedPoints.push(`技能匹配：${js}`);
         skillMatchCount++;
