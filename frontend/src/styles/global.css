@@ -1,0 +1,118 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC',
+    'Hiragino Sans GB', 'Microsoft YaHei', Roboto, sans-serif;
+  background: #f5f7fa;
+  color: #333;
+}
+
+.container {
+  padding: 24px;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.page-title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #1f1f1f;
+}
+
+.card-title {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.match-score-high {
+  color: #52c41a;
+  font-weight: 600;
+}
+
+.match-score-medium {
+  color: #faad14;
+  font-weight: 600;
+}
+
+.match-score-low {
+  color: #ff4d4f;
+  font-weight: 600;
+}
+
+.match-point {
+  padding: 4px 8px;
+  margin: 4px 4px 4px 0;
+  border-radius: 4px;
+  display: inline-block;
+  font-size: 12px;
+}
+
+.match-point-match {
+  background: #f6ffed;
+  color: #389e0d;
+  border: 1px solid #b7eb8f;
+}
+
+.match-point-gap {
+  background: #fff2f0;
+  color: #cf1322;
+  border: 1px solid #ffa39e;
+}
+
+.candidate-card {
+  transition: all 0.3s;
+}
+
+.candidate-card:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+.section-title {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #1f1f1f;
+  padding-left: 8px;
+  border-left: 3px solid #1677ff;
+}
+
+.upload-zone {
+  border: 2px dashed #d9d9d9;
+  border-radius: 8px;
+  padding: 60px 20px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s;
+  background: #fafafa;
+}
+
+.upload-zone:hover {
+  border-color: #1677ff;
+  background: #e6f4ff;
+}
+
+.upload-zone.dragging {
+  border-color: #1677ff;
+  background: #e6f4ff;
+}
+
+.status-tag-large {
+  font-size: 14px;
+  padding: 4px 12px;
+}
+
+.ant-layout {
+  min-height: 100vh;
+}
